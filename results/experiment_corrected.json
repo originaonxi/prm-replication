@@ -1,0 +1,1044 @@
+{
+  "paper": "arXiv:2603.17815",
+  "timestamp": "20260320_034706",
+  "config": {
+    "k_samples": 8,
+    "n_problems": 15
+  },
+  "metrics": {
+    "total_problems": 15,
+    "correct_solutions": 13,
+    "accuracy": 86.66666666666667,
+    "total_steps_scored": 124,
+    "avg_step_score": 0.0010080645161290322,
+    "positive_steps": 14,
+    "negative_steps": 18,
+    "pct_negative_steps": 14.516129032258066,
+    "total_api_calls": 1984,
+    "avg_steps_per_problem": 8.266666666666667
+  },
+  "correlation": {
+    "solutions_with_bad_step": 10,
+    "solutions_without_bad_step": 5,
+    "accuracy_with_bad_step": 0.9,
+    "accuracy_without_bad_step": 0.8,
+    "accuracy_difference": -0.09999999999999998,
+    "claim_supported": false
+  },
+  "distribution": {
+    "avg_step_score_correct_solutions": 0.003787878787878788,
+    "avg_step_score_incorrect_solutions": -0.01,
+    "score_gap": 0.013787878787878788,
+    "claim_supported": true,
+    "total_steps_analyzed": 124
+  },
+  "complexity": {
+    "avg_ms_per_step": 31588.123601398598,
+    "slope": 45394.94312602292,
+    "r_squared_linearity": 0.9520965784174855,
+    "complexity_confirmed": "O(N)",
+    "data_points": [
+      {
+        "n_steps": 5,
+        "time_ms": 133215,
+        "api_calls_per_step": 2,
+        "total_api_calls": 10,
+        "ms_per_step": 26643.0
+      },
+      {
+        "n_steps": 6,
+        "time_ms": 156944,
+        "api_calls_per_step": 2,
+        "total_api_calls": 12,
+        "ms_per_step": 26157.333333333332
+      },
+      {
+        "n_steps": 5,
+        "time_ms": 139321,
+        "api_calls_per_step": 2,
+        "total_api_calls": 10,
+        "ms_per_step": 27864.2
+      },
+      {
+        "n_steps": 15,
+        "time_ms": 636094,
+        "api_calls_per_step": 2,
+        "total_api_calls": 30,
+        "ms_per_step": 42406.26666666667
+      },
+      {
+        "n_steps": 13,
+        "time_ms": 507477,
+        "api_calls_per_step": 2,
+        "total_api_calls": 26,
+        "ms_per_step": 39036.692307692305
+      },
+      {
+        "n_steps": 6,
+        "time_ms": 166503,
+        "api_calls_per_step": 2,
+        "total_api_calls": 12,
+        "ms_per_step": 27750.5
+      },
+      {
+        "n_steps": 8,
+        "time_ms": 199343,
+        "api_calls_per_step": 2,
+        "total_api_calls": 16,
+        "ms_per_step": 24917.875
+      },
+      {
+        "n_steps": 13,
+        "time_ms": 413789,
+        "api_calls_per_step": 2,
+        "total_api_calls": 26,
+        "ms_per_step": 31829.923076923078
+      },
+      {
+        "n_steps": 8,
+        "time_ms": 268332,
+        "api_calls_per_step": 2,
+        "total_api_calls": 16,
+        "ms_per_step": 33541.5
+      },
+      {
+        "n_steps": 11,
+        "time_ms": 406069,
+        "api_calls_per_step": 2,
+        "total_api_calls": 22,
+        "ms_per_step": 36915.36363636364
+      },
+      {
+        "n_steps": 7,
+        "time_ms": 197862,
+        "api_calls_per_step": 2,
+        "total_api_calls": 14,
+        "ms_per_step": 28266.0
+      },
+      {
+        "n_steps": 4,
+        "time_ms": 93903,
+        "api_calls_per_step": 2,
+        "total_api_calls": 8,
+        "ms_per_step": 23475.75
+      },
+      {
+        "n_steps": 8,
+        "time_ms": 264130,
+        "api_calls_per_step": 2,
+        "total_api_calls": 16,
+        "ms_per_step": 33016.25
+      },
+      {
+        "n_steps": 5,
+        "time_ms": 168628,
+        "api_calls_per_step": 2,
+        "total_api_calls": 10,
+        "ms_per_step": 33725.6
+      },
+      {
+        "n_steps": 10,
+        "time_ms": 382756,
+        "api_calls_per_step": 2,
+        "total_api_calls": 20,
+        "ms_per_step": 38275.6
+      }
+    ]
+  },
+  "per_problem": [
+    {
+      "problem_id": "ARITH_001",
+      "is_correct": true,
+      "n_steps": 5,
+      "avg_score": 0.0,
+      "worst_step_score": -0.375,
+      "best_step_score": 0.25,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.25,
+          "p_before": 0.625,
+          "p_after": 0.875
+        },
+        {
+          "step": 4,
+          "score": -0.375,
+          "p_before": 1.0,
+          "p_after": 0.625
+        },
+        {
+          "step": 5,
+          "score": 0.125,
+          "p_before": 0.625,
+          "p_after": 0.75
+        }
+      ]
+    },
+    {
+      "problem_id": "ARITH_002",
+      "is_correct": true,
+      "n_steps": 6,
+      "avg_score": 0.0,
+      "worst_step_score": 0.0,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "ARITH_003",
+      "is_correct": true,
+      "n_steps": 5,
+      "avg_score": 0.0,
+      "worst_step_score": 0.0,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "ARITH_004",
+      "is_correct": false,
+      "n_steps": 15,
+      "avg_score": -0.016666666666666666,
+      "worst_step_score": -1.0,
+      "best_step_score": 0.875,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 8,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 9,
+          "score": 0.875,
+          "p_before": 0.0,
+          "p_after": 0.875
+        },
+        {
+          "step": 10,
+          "score": 0.0,
+          "p_before": 0.875,
+          "p_after": 0.875
+        },
+        {
+          "step": 11,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 12,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 13,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 14,
+          "score": -0.125,
+          "p_before": 1.0,
+          "p_after": 0.875
+        },
+        {
+          "step": 15,
+          "score": -1.0,
+          "p_before": 1.0,
+          "p_after": 0.0
+        }
+      ]
+    },
+    {
+      "problem_id": "ARITH_005",
+      "is_correct": true,
+      "n_steps": 13,
+      "avg_score": 0.07692307692307693,
+      "worst_step_score": -0.25,
+      "best_step_score": 1.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.25,
+          "p_before": 0.125,
+          "p_after": 0.375
+        },
+        {
+          "step": 2,
+          "score": -0.125,
+          "p_before": 0.375,
+          "p_after": 0.25
+        },
+        {
+          "step": 3,
+          "score": -0.25,
+          "p_before": 0.375,
+          "p_after": 0.125
+        },
+        {
+          "step": 4,
+          "score": -0.125,
+          "p_before": 0.125,
+          "p_after": 0.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 8,
+          "score": 1.0,
+          "p_before": 0.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 9,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 10,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 11,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 12,
+          "score": 0.0,
+          "p_before": 0.875,
+          "p_after": 0.875
+        },
+        {
+          "step": 13,
+          "score": 0.25,
+          "p_before": 0.75,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "ALG_001",
+      "is_correct": true,
+      "n_steps": 6,
+      "avg_score": 0.0,
+      "worst_step_score": 0.0,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "ALG_002",
+      "is_correct": true,
+      "n_steps": 8,
+      "avg_score": -0.015625,
+      "worst_step_score": -0.125,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 8,
+          "score": -0.125,
+          "p_before": 1.0,
+          "p_after": 0.875
+        }
+      ]
+    },
+    {
+      "problem_id": "ALG_003",
+      "is_correct": true,
+      "n_steps": 13,
+      "avg_score": -0.009615384615384616,
+      "worst_step_score": -0.875,
+      "best_step_score": 0.75,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": -0.875,
+          "p_before": 0.875,
+          "p_after": 0.0
+        },
+        {
+          "step": 2,
+          "score": 0.75,
+          "p_before": 0.25,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 8,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 9,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 10,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 11,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 12,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 13,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "ALG_004",
+      "is_correct": true,
+      "n_steps": 8,
+      "avg_score": -0.03125,
+      "worst_step_score": -0.25,
+      "best_step_score": 0.125,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": -0.25,
+          "p_before": 1.0,
+          "p_after": 0.75
+        },
+        {
+          "step": 2,
+          "score": -0.125,
+          "p_before": 0.75,
+          "p_after": 0.625
+        },
+        {
+          "step": 3,
+          "score": 0.125,
+          "p_before": 0.875,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.125,
+          "p_before": 0.875,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 8,
+          "score": -0.125,
+          "p_before": 1.0,
+          "p_after": 0.875
+        }
+      ]
+    },
+    {
+      "problem_id": "ALG_005",
+      "is_correct": true,
+      "n_steps": 11,
+      "avg_score": 0.06818181818181818,
+      "worst_step_score": -0.25,
+      "best_step_score": 0.75,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.125,
+          "p_before": 0.0,
+          "p_after": 0.125
+        },
+        {
+          "step": 2,
+          "score": 0.125,
+          "p_before": 0.125,
+          "p_after": 0.25
+        },
+        {
+          "step": 3,
+          "score": 0.75,
+          "p_before": 0.25,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": -0.25,
+          "p_before": 1.0,
+          "p_after": 0.75
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 0.75,
+          "p_after": 0.75
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 8,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 9,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 10,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 11,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "WORD_001",
+      "is_correct": true,
+      "n_steps": 7,
+      "avg_score": -0.10714285714285714,
+      "worst_step_score": -0.375,
+      "best_step_score": 0.125,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": -0.25,
+          "p_before": 1.0,
+          "p_after": 0.75
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.125,
+          "p_before": 0.875,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": -0.25,
+          "p_before": 1.0,
+          "p_after": 0.75
+        },
+        {
+          "step": 6,
+          "score": -0.375,
+          "p_before": 1.0,
+          "p_after": 0.625
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 0.875,
+          "p_after": 0.875
+        }
+      ]
+    },
+    {
+      "problem_id": "WORD_002",
+      "is_correct": true,
+      "n_steps": 4,
+      "avg_score": -0.0625,
+      "worst_step_score": -0.125,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": -0.125,
+          "p_before": 1.0,
+          "p_after": 0.875
+        },
+        {
+          "step": 2,
+          "score": -0.125,
+          "p_before": 1.0,
+          "p_after": 0.875
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "WORD_003",
+      "is_correct": true,
+      "n_steps": 8,
+      "avg_score": 0.015625,
+      "worst_step_score": -0.125,
+      "best_step_score": 0.25,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.25,
+          "p_before": 0.75,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 7,
+          "score": -0.125,
+          "p_before": 1.0,
+          "p_after": 0.875
+        },
+        {
+          "step": 8,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "WORD_004",
+      "is_correct": true,
+      "n_steps": 5,
+      "avg_score": 0.0,
+      "worst_step_score": 0.0,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 1.0,
+          "p_after": 1.0
+        }
+      ]
+    },
+    {
+      "problem_id": "WORD_005",
+      "is_correct": false,
+      "n_steps": 10,
+      "avg_score": 0.0,
+      "worst_step_score": 0.0,
+      "best_step_score": 0.0,
+      "step_scores": [
+        {
+          "step": 1,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 2,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 3,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 4,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 5,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 6,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 7,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 8,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 9,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        },
+        {
+          "step": 10,
+          "score": 0.0,
+          "p_before": 0.0,
+          "p_after": 0.0
+        }
+      ]
+    }
+  ]
+}
